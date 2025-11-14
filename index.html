@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Student Portfolio Builder</title>
+
+    <!-- CSS FILE INCLUDED -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+    <h1>Advanced Student Portfolio Builder</h1>
+    <button id="themeToggle">🌙 Dark Mode</button>
+</div>
+
+<div class="container">
+
+    <!-- LEFT : INPUT FORM -->
+    <div class="form-section">
+        <h2>Enter Your Information</h2>
+
+        <label>Name</label>
+        <input type="text" id="name">
+
+        <label>Profile Photo</label>
+        <input type="file" id="photoUpload" accept="image/*">
+
+        <label>Email</label>
+        <input type="email" id="email">
+
+        <label>About Yourself</label>
+        <textarea id="about" placeholder="Short bio"></textarea>
+
+        <label>Skills (comma separated)</label>
+        <input type="text" id="skills">
+
+        <label>Education</label>
+        <textarea id="education" placeholder="College, Degree, CGPA"></textarea>
+
+        <label>Projects</label>
+        <textarea id="projects" placeholder="Project Title - Description"></textarea>
+
+        <label>Contact Number</label>
+        <input type="text" id="contact">
+
+        <button onclick="generatePortfolio()">Generate Portfolio</button>
+    </div>
+
+    <!-- RIGHT : PORTFOLIO PREVIEW -->
+    <div class="preview-section">
+        <h2>Portfolio Preview</h2>
+        <div id="portfolioPreview"></div>
+        <button id="downloadBtn" onclick="downloadPDF()">Download as PDF</button>
+    </div>
+
+</div>
+
+<!-- JAVASCRIPT FILE INCLUDED -->
+<script src="script.js"></script>
+
+</body>
+</html>
